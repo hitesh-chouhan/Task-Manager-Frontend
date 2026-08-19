@@ -21,7 +21,7 @@ function Signup(){
 
     return(
         <form onSubmit={handleSubmit}>
-            <input type="text" value = {email} onChange={(e)=>setEmail(e.target.value)} />
+            <input type="text" value = {email} onChange={(e)=>setEmail(e.target.value) } style={{ border: "2px solid red", color: "white", background: "white" }} />
             <input type="text" value = {password} onChange={(e)=>setPassword(e.target.value)} />
             {error && <p style={{color:red}}>{error}</p>}
             <button type="submit">signup</button>

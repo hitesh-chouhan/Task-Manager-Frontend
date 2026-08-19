@@ -25,20 +25,27 @@ function Login() {
   }
 
   return (
-    <form onSubmit={handleSubmit}>
-      <input
-        type="email"
-        value={email}
-        onChange={(e) => setEmail(e.target.value)}
-      />
-      <input
-        type="password"
-        value={password} placeholder="Email"
-        onChange={(e) => setPassword(e.target.value)}
-      />
-      {error && <p style={{ color: "red" }}>{error}</p>}
-      <button type="submit">Login</button>
-    </form>
+    <div className="max-w-sm mx-auto p-6 mt-20 bg-gray-50 rounded shadow">
+      <h2 className="text-xl font-bold mb-4">Login</h2>
+      <form onSubmit={handleSubmit} className="flex flex-col gap-3">
+        <input
+          type="email"
+          value={email}
+          placeholder="Email"
+          onChange={(e) => setEmail(e.target.value)}
+          className="border-2 p-1 rounded"
+        />
+        <input
+          type="password"
+          value={password}
+          placeholder="Password"
+          onChange={(e) => setPassword(e.target.value)}
+          className="border-2 p-1 rounded"
+        />
+        {error && <p style={{ color: "red" }}>{error}</p>}
+        <button type="submit" className="bg-blue-300 p-2 rounded hover:bg-amber-500">Login</button>
+      </form>
+    </div>
   );
 }
 
